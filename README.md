@@ -26,3 +26,5 @@ Add the cloned repository root to Unity Hub using **Unity 6000.2.8f1**. Let Unit
 ## Credits
 
 The project includes Unity course content and third-party assets. The bundled [Roboto license](Assets/Course%20Library/Fonts/Roboto/LICENSE.txt) documents its terms.
+
+[View a gameplay screenshot](https://github.com/ronaldoLS/rs-studio/blob/main/public/images/unity-vr/Fuel_Rush/img1_fuel_rush.jpg).
